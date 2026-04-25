@@ -2142,38 +2142,49 @@ only screen and (min-width: 1400px) {
 
 .brand-area .clients-logos {
   text-align: center;
-  display: inline-block;
+  display: block;
   margin-top: 20px;
+}
+
+.brand-area .clients-logos .client-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap; /* Force single line per row */
+  margin-bottom: 20px;
 }
 
 .brand-area .clients-logos .single-image {
   display: inline-block;
-  margin: 13px 10px;
-  background-color: var(--white);
-  line-height: 100px;
-  padding: 8px 25px;
-  border-radius: 8px;
-  -webkit-transition: all 0.4s ease-out 0s;
-  -moz-transition: all 0.4s ease-out 0s;
-  -ms-transition: all 0.4s ease-out 0s;
-  -o-transition: all 0.4s ease-out 0s;
+  margin: 10px 12px;
+  background-color: transparent;
+  line-height: normal;
+  padding: 0;
+  border-radius: 0;
   transition: all 0.4s ease-out 0s;
-  border: 1px solid #eee;
+  border: none;
+  flex: 0 0 auto; /* Prevent shrinking */
 }
 
 .brand-area .clients-logos .single-image:hover {
-  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.096);
-  -webkit-transform: translateY(-5px);
-  -moz-transform: translateY(-5px);
-  -ms-transform: translateY(-5px);
-  -o-transform: translateY(-5px);
   transform: translateY(-5px);
 }
 
 .brand-area .clients-logos img {
-  max-width: 170px;
+  max-width: 110px; /* Reduced to fit 9 in a row */
+  max-height: 60px; /* Reduced height for consistency */
+  object-fit: contain;
   transition: all 0.4s ease-in-out;
   cursor: pointer;
+}
+
+@media (max-width: 991px) {
+  .brand-area .clients-logos .client-row {
+    flex-wrap: wrap;
+  }
+}
+
+.brand-area .clients-logos img:hover {
+  transform: scale(1.05);
 }
 
 /* ===== Buttons Css ===== */
@@ -2204,6 +2215,7 @@ only screen and (min-width: 1400px) {
   position: relative;
   z-index: 3;
   padding-top: 100px;
+  padding-bottom: 100px;
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px) {
@@ -2374,7 +2386,7 @@ only screen and (min-width: 1400px) {
 }
 
 .map-style-9 {
-  margin-top: -130px;
+  margin-top: 0;
 }
 
 

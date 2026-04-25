@@ -329,7 +329,7 @@
             <div class="service-content">
               <h4>EDMS - Electronic Document Management System</h4>
               <p>
-                A centralized platform to digitize, organize, and securely manage all business documents. Automate approvals, enforce role-based access, and track versions with full audit trails. Enables paperless operations, faster collaboration, and strong compliance control.
+                A centralized platform to digitize, organize, and securely manage all business documents. Automate approvals, enforce role-based access, and track versions with full audit trails. 
               </p>
             </div>
           </div>
@@ -382,8 +382,7 @@
             <div class="service-content">
               <h4>Hospital Management</h4>
               <p>
-               A unified platform to manage clinical and administrative hospital operations in real time. Handle patients, appointments, billing, pharmacy, labs, and inventory seamlessly across departments. Dashboards and reports improve care quality, accuracy, and operational efficiency.
-              </p>
+               A unified platform to manage clinical and administrative hospital operations in real time. Handle patients, appointments, billing, pharmacy, labs, and inventory seamlessly across departments. 
             </div>
           </div>
         </div>
@@ -395,7 +394,7 @@
             <div class="service-content">
               <h4>ERP</h4>
               <p>
-                A unified platform that connects finance, inventory, HR, sales, and operations in one system. Automate billing, payroll, procurement, and core business processes with centralized data. Real-time dashboards improve efficiency, accuracy, and scalability across the organization.
+                A unified platform that connects finance, inventory, HR, sales, and operations in one system. Automate billing, payroll, procurement, and core business processes with centralized data.
               </p>
             </div>
           </div>
@@ -559,26 +558,37 @@
     <!--======  End Section Title Five ======-->
     <div class="container">
       <div class="row">
-        <div class="col-lg-8 offset-lg-2 col-12">
+        <div class="col-lg-12 col-12">
           <div class="clients-logos">
-            <div class="single-image">
-              <img src="assets/images/client-logo/graygrids.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/uideck.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/ayroui.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/lineicons.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/tailwindtemplates.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/ecomhtml.svg" alt="Brand Logo Images" />
-            </div>
+            <?php
+              $client_dir = "assets/images/clients/";
+              if (is_dir($client_dir)) {
+                  $files = scandir($client_dir);
+                  $logo_files = [];
+                  foreach ($files as $file) {
+                      if ($file !== '.' && $file !== '..' && !is_dir($client_dir . $file) && strpos($file, '.') !== 0) {
+                          $logo_files[] = $file;
+                      }
+                  }
+                  
+                  $total = count($logo_files);
+                  $half = ceil($total / 2);
+                  
+                  // Row 1
+                  echo '<div class="client-row">';
+                  for ($i = 0; $i < $half; $i++) {
+                      echo '<div class="single-image"><img src="' . $client_dir . $logo_files[$i] . '" alt="Client Logo" /></div>';
+                  }
+                  echo '</div>';
+                  
+                  // Row 2
+                  echo '<div class="client-row">';
+                  for ($i = $half; $i < $total; $i++) {
+                      echo '<div class="single-image"><img src="' . $client_dir . $logo_files[$i] . '" alt="Client Logo" /></div>';
+                  }
+                  echo '</div>';
+              }
+            ?>
           </div>
         </div>
       </div>
@@ -601,7 +611,7 @@
                   <div class="contact-content">
                     <h4>Contact</h4>
                     <p>0984537278623</p>
-                    <p>yourmail@gmail.com</p>
+                    <p>sales@kuraltelecom.com</p>
                   </div>
                 </div>
               </div>
@@ -674,7 +684,7 @@
                 <div class="col-12">
                   <div class="button text-end rounded-buttons">
                     <button type="submit" class="btn primary-btn rounded-btn">
-                      Send Message
+                      Submit
                     </button>
                   </div>
                     </div>

@@ -1,3 +1,4 @@
+<?php require_once 'config.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -37,7 +38,7 @@
       <div class="row">
         <div class="col-lg-12">
           <nav class="navbar navbar-expand-lg">
-            <a class="navbar-brand" href="index.html">
+            <a class="navbar-brand" href="index.php">
               <img src="assets/images/white-logo.svg" alt="Logo" />
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNine"
@@ -84,7 +85,7 @@
     </div>
     <div class="sidebar-content">
       <div class="sidebar-logo">
-        <a href="index.html"><img src="assets/images/logo.svg" alt="Logo" /></a>
+        <a href="index.php"><img src="assets/images/logo.svg" alt="Logo" /></a>
       </div>
       <p class="text">Professional hardware fitting and software solutions for your business. Expert installation of
         CCTV, RAM, and more.</p>
@@ -326,10 +327,9 @@
               <i class="lni lni-capsule"></i>
             </div>
             <div class="service-content">
-              <h4>CCTV & Security</h4>
+              <h4>EDMS - Electronic Document Management System</h4>
               <p>
-                Expert installation of advanced surveillance systems,
-                ensuring comprehensive coverage and remote monitoring capabilities.
+                A centralized platform to digitize, organize, and securely manage all business documents. Automate approvals, enforce role-based access, and track versions with full audit trails. Enables paperless operations, faster collaboration, and strong compliance control.
               </p>
             </div>
           </div>
@@ -340,7 +340,7 @@
               <i class="lni lni-bootstrap"></i>
             </div>
             <div class="service-content">
-              <h4>Hardware Upgrades</h4>
+              <h4>Telecom Management</h4>
               <p>
                 Professional fitting of high-performance RAM, SSDs,
                 and specialized hardware components to boost your system's speed.
@@ -354,10 +354,9 @@
               <i class="lni lni-shortcode"></i>
             </div>
             <div class="service-content">
-              <h4>System Software</h4>
+              <h4>School Management</h4>
               <p>
-                Seamless OS installation, driver configuration,
-                and software optimization tailored to your hardware specifications.
+                
               </p>
             </div>
           </div>
@@ -368,10 +367,9 @@
               <i class="lni lni-dashboard"></i>
             </div>
             <div class="service-content">
-              <h4>Network Setup</h4>
+              <h4>CRM</h4>
               <p>
-                Designing and implementing robust wired and wireless
-                network infrastructures for reliable business connectivity.
+                CRM & ERP Integrated Business Suite Manage leads, sales, finance, inventory, and customer data in one centralized platform. Gain real-time insights, automate processes, and improve decision-making across teams.
               </p>
             </div>
           </div>
@@ -382,10 +380,9 @@
               <i class="lni lni-layers"></i>
             </div>
             <div class="service-content">
-              <h4>Maintenance Support</h4>
+              <h4>Hospital Management</h4>
               <p>
-                Regular hardware health checks and software maintenance
-                to prevent downtime and extend the life of your equipment.
+               A unified platform to manage clinical and administrative hospital operations in real time. Handle patients, appointments, billing, pharmacy, labs, and inventory seamlessly across departments. Dashboards and reports improve care quality, accuracy, and operational efficiency.
               </p>
             </div>
           </div>
@@ -396,10 +393,9 @@
               <i class="lni lni-reload"></i>
             </div>
             <div class="service-content">
-              <h4>Custom Solutions</h4>
+              <h4>ERP</h4>
               <p>
-                Tailored hardware-software packages designed to
-                meet the unique operational requirements of your business.
+                A unified platform that connects finance, inventory, HR, sales, and operations in one system. Automate billing, payroll, procurement, and core business processes with centralized data. Real-time dashboards improve efficiency, accuracy, and scalability across the organization.
               </p>
             </div>
           </div>
@@ -652,7 +648,7 @@
                 </div>
               </div>
             </div>
-            <form action="#" class="contact-form">
+            <form id="contact-form" action="<?php echo $_ENV['API_URL'] ?? 'contact.php'; ?>" method="POST" class="contact-form">
               <div class="row">
                 <div class="col-md-6">
                   <input type="text" name="name" id="name" placeholder="Name" required />
@@ -666,7 +662,7 @@
                   <input type="text" name="phone" id="phone" placeholder="Phone" required />
                 </div>
                 <div class="col-md-6">
-                  <input type="text" name="subject" id="email" placeholder="Subject" required />
+                  <input type="text" name="subject" id="subject" placeholder="Subject" required />
                 </div>
               </div>
               <div class="row">
@@ -681,9 +677,15 @@
                       Send Message
                     </button>
                   </div>
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </form>
+                <div class="row">
+                  <div class="col-12">
+                    <div id="form-message" class="mt-3 text-center" style="display: none;"></div>
+                  </div>
+                </div>
+              </form>
           </div>
         </div>
       </div>
@@ -712,7 +714,7 @@
               <!-- Single Widget -->
               <div class="footer-widget f-about">
                 <div class="logo">
-                  <a href="index.html">
+                  <a href="index.php">
                     <img src="assets/images/logo.svg" alt="#" class="img-fluid" />
                   </a>
                 </div>
@@ -878,6 +880,52 @@
         'source': 'youtube',
         'width': 900,
         'autoplayVideos': true,
+      });
+    }
+
+    // ========= Contact Form Submission
+    const contactForm = document.getElementById('contact-form');
+    const formMessage = document.getElementById('form-message');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        const formData = new FormData(contactForm);
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        const originalBtnText = submitBtn.innerHTML;
+
+        // Visual feedback: Loading state
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="lni lni-spinner-arrow spinning"></i> Sending...';
+        formMessage.style.display = 'none';
+
+        console.log('Fetching:', "<?php echo $_ENV['API_URL'] ?? 'contact.php'; ?>");
+        fetch("<?php echo $_ENV['API_URL'] ?? 'contact.php'; ?>", {
+          method: 'POST',
+          body: formData
+        })
+          .then(response => response.json())
+          .then(data => {
+            formMessage.style.display = 'block';
+            formMessage.textContent = data.message;
+            
+            if (data.status === 'success') {
+              formMessage.className = 'mt-3 text-center text-success fw-bold';
+              contactForm.reset();
+            } else {
+              formMessage.className = 'mt-3 text-center text-danger fw-bold';
+            }
+          })
+          .catch(error => {
+            formMessage.style.display = 'block';
+            formMessage.textContent = 'Something went wrong. Please try again later.';
+            formMessage.className = 'mt-3 text-center text-danger fw-bold';
+          })
+          .finally(() => {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnText;
+          });
       });
     }
   </script>

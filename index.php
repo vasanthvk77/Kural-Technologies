@@ -442,26 +442,37 @@
     <!--======  End Section Title Five ======-->
     <div class="container">
       <div class="row">
-        <div class="col-lg-8 offset-lg-2 col-12">
+        <div class="col-lg-12 col-12">
           <div class="clients-logos">
-            <div class="single-image">
-              <img src="assets/images/client-logo/graygrids.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/uideck.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/ayroui.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/lineicons.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/tailwindtemplates.svg" alt="Brand Logo Images" />
-            </div>
-            <div class="single-image">
-              <img src="assets/images/client-logo/ecomhtml.svg" alt="Brand Logo Images" />
-            </div>
+            <?php
+              $client_dir = "assets/images/clients/";
+              if (is_dir($client_dir)) {
+                  $files = scandir($client_dir);
+                  $logo_files = [];
+                  foreach ($files as $file) {
+                      if ($file !== '.' && $file !== '..' && !is_dir($client_dir . $file) && strpos($file, '.') !== 0) {
+                          $logo_files[] = $file;
+                      }
+                  }
+                  
+                  $total = count($logo_files);
+                  $half = ceil($total / 2);
+                  
+                  // Row 1
+                  echo '<div class="client-row">';
+                  for ($i = 0; $i < $half; $i++) {
+                      echo '<div class="single-image"><img src="' . $client_dir . $logo_files[$i] . '" alt="Client Logo" /></div>';
+                  }
+                  echo '</div>';
+                  
+                  // Row 2
+                  echo '<div class="client-row">';
+                  for ($i = $half; $i < $total; $i++) {
+                      echo '<div class="single-image"><img src="' . $client_dir . $logo_files[$i] . '" alt="Client Logo" /></div>';
+                  }
+                  echo '</div>';
+              }
+            ?>
           </div>
         </div>
       </div>
@@ -484,7 +495,7 @@
                   <div class="contact-content">
                     <h4>Contact</h4>
                     <p>0984537278623</p>
-                    <p>yourmail@gmail.com</p>
+                    <p>sales@kuraltelecom.com</p>
                   </div>
                 </div>
               </div>
@@ -557,7 +568,7 @@
                 <div class="col-12">
                   <div class="button text-end rounded-buttons">
                     <button type="submit" class="btn primary-btn rounded-btn">
-                      Send Message
+                      Submit
                     </button>
                   </div>
                     </div>

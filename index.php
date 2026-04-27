@@ -10,10 +10,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
   <!--====== Title ======-->
-  <title>TechFit | Professional Hardware & Software Solutions</title>
+  <title>Kural Technologies</title>
 
   <!--====== Favicon Icon ======-->
-  <link rel="shortcut icon" href="../assets/images/favicon.svg" type="image/svg" />
+  <link rel="shortcut icon" href="assets/images/header/Kural_Technologies_Logo.png" type="image/png" />
 
 
 
@@ -31,99 +31,7 @@
 
 <body>
 
-  <!--====== NAVBAR NINE PART START ======-->
-
-  <section class="navbar-area navbar-nine">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
-          <nav class="navbar navbar-expand-lg">
-            <a class="navbar-brand" href="index.php">
-              <img src="assets/images/white-logo.svg" alt="Logo" />
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNine"
-              aria-controls="navbarNine" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="toggler-icon"></span>
-              <span class="toggler-icon"></span>
-              <span class="toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse sub-menu-bar" id="navbarNine">
-              <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                  <a class="page-scroll active" href="#hero-area">Home</a>
-                </li>
-                <li class="nav-item">
-                  <a class="page-scroll" href="#products">products</a>
-                </li>
-
-                <li class="nav-item">
-                  <a class="page-scroll" href="#contact">Contact</a>
-                </li>
-              </ul>
-            </div>
-
-            <div class="navbar-btn d-none d-lg-inline-block">
-              <a class="menu-bar" href="#side-menu-left"><i class="lni lni-menu"></i></a>
-            </div>
-          </nav>
-          <!-- navbar -->
-        </div>
-      </div>
-      <!-- row -->
-    </div>
-    <!-- container -->
-  </section>
-
-  <!--====== NAVBAR NINE PART ENDS ======-->
-
-  <!--====== SIDEBAR PART START ======-->
-
-  <div class="sidebar-left">
-    <div class="sidebar-close">
-      <a class="close" href="#close"><i class="lni lni-close"></i></a>
-    </div>
-    <div class="sidebar-content">
-      <div class="sidebar-logo">
-        <a href="index.php"><img src="assets/images/logo.svg" alt="Logo" /></a>
-      </div>
-      <p class="text">Professional hardware fitting and software solutions for your business. Expert installation of
-        CCTV, RAM, and more.</p>
-      <!-- logo -->
-      <div class="sidebar-menu">
-        <h5 class="menu-title">Quick Links</h5>
-        <ul>
-          <li><a href="javascript:void(0)">About Us</a></li>
-          <li><a href="javascript:void(0)">Our Team</a></li>
-          <li><a href="javascript:void(0)">Latest News</a></li>
-          <li><a href="javascript:void(0)">Contact Us</a></li>
-        </ul>
-      </div>
-      <!-- menu -->
-      <div class="sidebar-social align-items-center justify-content-center">
-        <h5 class="social-title">Follow Us On</h5>
-        <ul>
-          <li>
-            <a href="javascript:void(0)"><i class="lni lni-facebook-filled"></i></a>
-          </li>
-          <li>
-            <a href="javascript:void(0)"><i class="lni lni-twitter-original"></i></a>
-          </li>
-          <li>
-            <a href="javascript:void(0)"><i class="lni lni-linkedin-original"></i></a>
-          </li>
-          <li>
-            <a href="javascript:void(0)"><i class="lni lni-youtube"></i></a>
-          </li>
-        </ul>
-      </div>
-      <!-- sidebar social -->
-    </div>
-    <!-- content -->
-  </div>
-  <div class="overlay-left"></div>
-
-  <!--====== SIDEBAR PART ENDS ======-->
+  <?php include 'navbar.php'; ?>
 
   <!-- Start header Area -->
   <section id="hero-area" class="header-area header-eight">
@@ -320,88 +228,63 @@
     </div>
     <!--======  End Section Title Five ======-->
     <div class="container">
-      <div class="row">
-        <div class="col-lg-4 col-md-6">
-          <div class="single-products">
-            <div class="service-icon">
-              <i class="lni lni-capsule"></i>
-            </div>
-            <div class="service-content">
-              <h4>EDMS - Electronic Document Management System</h4>
-              <p>
-                A centralized platform to digitize, organize, and securely manage all business documents. Automate approvals, enforce role-based access, and track versions with full audit trails. Enables paperless operations, faster collaboration, and strong compliance control.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="single-products">
-            <div class="service-icon">
-              <i class="lni lni-bootstrap"></i>
-            </div>
-            <div class="service-content">
-              <h4>Telecom Management</h4>
-              <p>
-                Professional fitting of high-performance RAM, SSDs,
-                and specialized hardware components to boost your system's speed.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="single-products">
-            <div class="service-icon">
-              <i class="lni lni-shortcode"></i>
-            </div>
-            <div class="service-content">
-              <h4>School Management</h4>
-              <p>
-                
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="single-products">
-            <div class="service-icon">
-              <i class="lni lni-dashboard"></i>
-            </div>
-            <div class="service-content">
-              <h4>CRM</h4>
-              <p>
-                CRM & ERP Integrated Business Suite Manage leads, sales, finance, inventory, and customer data in one centralized platform. Gain real-time insights, automate processes, and improve decision-making across teams.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="single-products">
-            <div class="service-icon">
-              <i class="lni lni-layers"></i>
-            </div>
-            <div class="service-content">
-              <h4>Hospital Management</h4>
-              <p>
-               A unified platform to manage clinical and administrative hospital operations in real time. Handle patients, appointments, billing, pharmacy, labs, and inventory seamlessly across departments. Dashboards and reports improve care quality, accuracy, and operational efficiency.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-          <div class="single-products">
-            <div class="service-icon">
-              <i class="lni lni-reload"></i>
-            </div>
-            <div class="service-content">
-              <h4>ERP</h4>
-              <p>
-                A unified platform that connects finance, inventory, HR, sales, and operations in one system. Automate billing, payroll, procurement, and core business processes with centralized data. Real-time dashboards improve efficiency, accuracy, and scalability across the organization.
-              </p>
-            </div>
-          </div>
-        </div>
+      <div class="row" id="dynamic-products-container">
+        <!-- Products will be loaded from JSON -->
       </div>
     </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        fetch('assets/data/products_page.json')
+          .then(response => response.json())
+          .then(data => {
+            const container = document.getElementById('dynamic-products-container');
+            const icons = {
+              'edms': 'lni-files',
+              'telecom': 'lni-signal',
+              'school': 'lni-graduation',
+              'crm': 'lni-users',
+              'hospital': 'lni-hospital',
+              'erp': 'lni-cog'
+            };
+
+            data.productsData.forEach(product => {
+              const icon = icons[product.id] || 'lni-package';
+              const col = document.createElement('div');
+              col.className = 'col-lg-4 col-md-6 mb-4';
+              col.innerHTML = `
+                <div class="single-products" style="cursor: pointer; transition: all 0.3s ease; border: 1px solid #eee; height: 100%;" onclick="window.location.href='product-details.php?id=${product.id}'">
+                  <div class="service-icon" style="background: #f0f7ff; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 25px;">
+                    <i class="lni ${icon}" style="font-size: 32px; color: #3884ff;"></i>
+                  </div>
+                  <div class="service-content">
+                    <h4 style="font-weight: 700; margin-bottom: 15px;">${product.fullTitle || product.id.toUpperCase()}</h4>
+                    <p style="color: #666; line-height: 1.6;">
+                      ${product.description}
+                    </p>
+                  </div>
+                </div>
+              `;
+              
+              // Add hover effect
+              const card = col.querySelector('.single-products');
+              card.onmouseover = () => {
+                card.style.borderColor = '#3884ff';
+                card.style.boxShadow = '0 15px 30px rgba(0,0,0,0.1)';
+                card.style.transform = 'translateY(-10px)';
+              };
+              card.onmouseout = () => {
+                card.style.borderColor = '#eee';
+                card.style.boxShadow = 'none';
+                card.style.transform = 'translateY(0)';
+              };
+
+              container.appendChild(col);
+            });
+          })
+          .catch(error => console.error('Error loading products:', error));
+      });
+    </script>
   </section>
   <!-- ===== service-area end ===== -->
 
@@ -703,176 +586,10 @@
   </section>
   <!-- ========================= map-section end ========================= -->
 
-  <!-- Start Footer Area -->
-  <footer class="footer-area footer-eleven">
-    <!-- Start Footer Top -->
-    <div class="footer-top">
-      <div class="container">
-        <div class="inner-content">
-          <div class="row">
-            <div class="col-lg-4 col-md-6 col-12">
-              <!-- Single Widget -->
-              <div class="footer-widget f-about">
-                <div class="logo">
-                  <a href="index.php">
-                    <img src="assets/images/logo.svg" alt="#" class="img-fluid" />
-                  </a>
-                </div>
-                <p>
-                  Providing professional hardware fitting and software integration
-                  products for the modern business.
-                </p>
-                <p class="copyright-text">
-                  <span>© 2024 TechFit Solutions.</span>Designed and Developed by
-                  <a href="javascript:void(0)" rel="nofollow"> Ayro UI </a>. <br> Distributed by <a
-                    href="http://themewagon.com" target="_blank">ThemeWagon</a>
-                </p>
-              </div>
-              <!-- End Single Widget -->
-            </div>
-            <div class="col-lg-2 col-md-6 col-12">
-              <!-- Single Widget -->
-              <div class="footer-widget f-link">
-                <h5>Solutions</h5>
-                <ul>
-                  <li><a href="javascript:void(0)">Marketing</a></li>
-                  <li><a href="javascript:void(0)">Analytics</a></li>
-                  <li><a href="javascript:void(0)">Commerce</a></li>
-                  <li><a href="javascript:void(0)">Insights</a></li>
-                </ul>
-              </div>
-              <!-- End Single Widget -->
-            </div>
-            <div class="col-lg-2 col-md-6 col-12">
-              <!-- Single Widget -->
-              <div class="footer-widget f-link">
-                <h5>Support</h5>
-                <ul>
-
-                  <li><a href="javascript:void(0)">Documentation</a></li>
-                  <li><a href="javascript:void(0)">Guides</a></li>
-                  <li><a href="javascript:void(0)">API Status</a></li>
-                </ul>
-              </div>
-              <!-- End Single Widget -->
-            </div>
-            <div class="col-lg-4 col-md-6 col-12">
-              <!-- Single Widget -->
-              <div class="footer-widget newsletter">
-                <h5>Subscribe</h5>
-                <p>Subscribe to our newsletter for the latest updates</p>
-                <form action="#" method="get" target="_blank" class="newsletter-form">
-                  <input name="EMAIL" placeholder="Email address" required="required" type="email" />
-                  <div class="button">
-                    <button class="sub-btn">
-                      <i class="lni lni-envelope"></i>
-                    </button>
-                  </div>
-                </form>
-              </div>
-              <!-- End Single Widget -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!--/ End Footer Top -->
-  </footer>
-  <!--/ End Footer Area -->
-
-
-
-  <a href="#" class="scroll-top btn-hover">
-    <i class="lni lni-chevron-up"></i>
-  </a>
-
-
-  <script src="assets/js/glightbox.min.js"></script>
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/tiny-slider.js"></script>
+  <?php include 'footer.php'; ?>
 
   <script>
-    // ===== Custom Navbar Toggle Logic (Replacing Bootstrap)
-    let navbarToggler = document.querySelector(".navbar-toggler");
-    let navbarCollapse = document.querySelector(".navbar-collapse");
-
-    navbarToggler.addEventListener("click", function (e) {
-      e.stopPropagation();
-      navbarToggler.classList.toggle("active");
-      navbarCollapse.classList.toggle("show");
-    });
-
-    // ===== Close Navbar when a link is clicked (Mobile)
-    let navLinks = document.querySelectorAll(".navbar-nav a");
-    navLinks.forEach(link => {
-      link.addEventListener("click", function () {
-        navbarToggler.classList.remove("active");
-        navbarCollapse.classList.remove("show");
-      });
-    });
-
-    // ===== Close Navbar when clicking outside
-    document.addEventListener("click", function (e) {
-      if (navbarCollapse.classList.contains("show") && !navbarCollapse.contains(e.target) && !navbarToggler.contains(e.target)) {
-        navbarToggler.classList.remove("active");
-        navbarCollapse.classList.remove("show");
-      }
-    });
-
-    // ===== Custom Tab Logic (Replacing Bootstrap)
-    let tabButtons = document.querySelectorAll('[data-bs-toggle="tab"]');
-    tabButtons.forEach(button => {
-      button.addEventListener("click", function (e) {
-        e.preventDefault();
-
-        // Remove active class from all buttons in same nav
-        let nav = button.closest(".nav-tabs");
-        nav.querySelectorAll(".nav-link").forEach(btn => btn.classList.remove("active"));
-        button.classList.add("active");
-
-        // Hide all tab panes in targeted content area
-        let targetId = button.getAttribute("data-bs-target");
-        let tabContent = document.querySelector(targetId).parentElement;
-        tabContent.querySelectorAll(".tab-pane").forEach(pane => {
-          pane.classList.remove("show");
-          pane.classList.remove("active");
-        });
-
-        // Show target pane
-        let targetPane = document.querySelector(targetId);
-        targetPane.classList.add("active");
-        setTimeout(() => targetPane.classList.add("show"), 10);
-      });
-    });
-
-    // ==== Sidebar Left Toggle
-    let sidebarLeft = document.querySelector(".sidebar-left");
-    let overlayLeft = document.querySelector(".overlay-left");
-    let sidebarClose = document.querySelector(".sidebar-close .close");
-    let sideMenuLeft = document.querySelector(".navbar-nine .menu-bar");
-
-    if (sideMenuLeft) {
-      sideMenuLeft.addEventListener("click", function () {
-        sidebarLeft.classList.add("open");
-        overlayLeft.classList.add("open");
-      });
-    }
-
-    if (overlayLeft) {
-      overlayLeft.addEventListener("click", function () {
-        sidebarLeft.classList.remove("open");
-        overlayLeft.classList.remove("open");
-      });
-    }
-
-    if (sidebarClose) {
-      sidebarClose.addEventListener("click", function () {
-        sidebarLeft.classList.remove("open");
-        overlayLeft.classList.remove("open");
-      });
-    }
-
-    //========= GLightbox
+    //========= GLightbox (Page specific)
     if (typeof GLightbox !== 'undefined') {
       GLightbox({
         'href': 'https://www.youtube.com/watch?v=r44RKWyfcFw&fbclid=IwAR21beSJORalzmzokxDRcGfkZA1AtRTE__l5N4r09HcGS5Y6vOluyouM9EM',
@@ -883,25 +600,21 @@
       });
     }
 
-    // ========= Contact Form Submission
+    // ========= Contact Form Submission (Page specific)
     const contactForm = document.getElementById('contact-form');
     const formMessage = document.getElementById('form-message');
 
     if (contactForm) {
       contactForm.addEventListener('submit', function (e) {
         e.preventDefault();
-
         const formData = new FormData(contactForm);
         const submitBtn = contactForm.querySelector('button[type="submit"]');
         const originalBtnText = submitBtn.innerHTML;
 
-        // Visual feedback: Loading state
         submitBtn.disabled = true;
         submitBtn.innerHTML = '<i class="lni lni-spinner-arrow spinning"></i> Sending...';
-        formMessage.style.display = 'none';
-
-        console.log('Fetching:', "<?php echo $_ENV['API_URL'] ?? 'contact.php'; ?>");
-        fetch("<?php echo $_ENV['API_URL'] ?? 'contact.php'; ?>", {
+        
+        fetch("contact.php", {
           method: 'POST',
           body: formData
         })
@@ -909,13 +622,8 @@
           .then(data => {
             formMessage.style.display = 'block';
             formMessage.textContent = data.message;
-            
-            if (data.status === 'success') {
-              formMessage.className = 'mt-3 text-center text-success fw-bold';
-              contactForm.reset();
-            } else {
-              formMessage.className = 'mt-3 text-center text-danger fw-bold';
-            }
+            formMessage.className = data.status === 'success' ? 'mt-3 text-center text-success fw-bold' : 'mt-3 text-center text-danger fw-bold';
+            if (data.status === 'success') contactForm.reset();
           })
           .catch(error => {
             formMessage.style.display = 'block';
@@ -930,5 +638,4 @@
     }
   </script>
 </body>
-
 </html>

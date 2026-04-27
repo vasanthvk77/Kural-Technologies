@@ -1,0 +1,225 @@
+{
+  "productsData": [
+    {
+      "id": "edms",
+      "shortLabel": "EDMS",
+      "summaryTitle": "Efficient solution for digital document management",
+      "fullTitle": "Electronic Document Management System",
+      "description": "A centralized platform to manage leads, customers, sales, support, and daily operations in one place. Track every interaction in real time, automate workflows, and improve team efficiency. Powerful dashboards and reports provide insights that drive smarter decisions and business growth",
+      "productName": "ProDeskEDMS",
+      "category": "Document · Workflow",
+      "year": "2024",
+      "features": [
+        "Document Repository",
+        "OCR Search",
+        "Version Control",
+        "Workflow Automation",
+        "Remote Access"
+      ],
+      "detailedFeatures": [
+        {
+          "title": "Centralized Document Repository",
+          "points": [
+              "Store all your business files in a single, secure digital vault.",
+              "Access documents from anywhere, anytime with cloud integration.",
+              "Advanced categorization and tagging for easy retrieval."
+          ],
+          "image": "https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&q=80&w=800&h=600"
+        },
+        {
+          "title": "Automated Workflows & Approvals",
+          "points": [
+              "Create custom approval paths for contracts, invoices, and more.",
+              "Automated notifications and reminders for pending tasks.",
+              "Track the status of any document in real-time."
+          ],
+          "image": "https://images.unsplash.com/photo-1454165833762-0204b28c674c?auto=format&fit=crop&q=80&w=800&h=600"
+        }
+      ],
+      "images": {
+        "primary": "https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&q=80&w=1200&h=600",
+        "secondary": "assets/images/products/edms-feature.jpg"
+      },
+      "path": "product-details.php?id=edms"
+    },
+    {
+      "id": "telecom",
+      "shortLabel": "Telecom",
+      "summaryTitle": "Hardware fitting and system speed optimization",
+      "fullTitle": "Telecom Management",
+      "description": "Professional fitting of high-performance RAM, SSDs, and specialized hardware components to boost your system's speed.",
+      "productName": "ProDeskTelecom",
+      "category": "Hardware · Network",
+      "year": "2024",
+      "features": [
+        "Network Infrastructure",
+        "Server Maintenance",
+        "Hardware Upgrades",
+        "System Optimization"
+      ],
+      "detailedFeatures": [
+        {
+          "title": "Hardware Fitting & Upgrades",
+          "points": [
+              "Expert installation of RAM and SSDs for maximum performance.",
+              "Diagnostic testing to identify hardware bottlenecks.",
+              "Custom hardware solutions tailored to your business needs."
+          ],
+          "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800&h=600"
+        }
+      ],
+      "images": {
+        "primary": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=1200&h=600"
+      },
+      "path": "product-details.php?id=telecom"
+    },
+    {
+      "id": "school",
+      "shortLabel": "School",
+      "summaryTitle": "Complete educational institution management",
+      "fullTitle": "School Management",
+      "description": "Streamline administrative tasks, student records, fee collection, and examination processes for educational institutions. A unified platform for teachers, students, and parents to stay connected and informed.",
+      "productName": "ProDeskSchool",
+      "category": "Education · SaaS",
+      "year": "2024",
+      "features": [
+        "Student Records",
+        "Fee Management",
+        "Exam Scheduling",
+        "Parent-Teacher Portal"
+      ],
+      "detailedFeatures": [
+        {
+          "title": "Student Lifecycle Management",
+          "points": [
+              "Manage admissions, attendance, and performance tracking.",
+              "Secure storage of student records and academic history.",
+              "Automated generation of report cards and certificates."
+          ],
+          "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800&h=600"
+        }
+      ],
+      "images": {
+        "primary": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=1200&h=600"
+      },
+      "path": "product-details.php?id=school"
+    },
+    {
+      "id": "crm",
+      "shortLabel": "CRM",
+      "summaryTitle": "Comprehensive CRM for seamless operations",
+      "fullTitle": "CRM - Comprehensive Customer Relationship Management",
+      "description": "CRM & ERP Integrated Business Suite Manage leads, sales, finance, inventory, and customer data in one centralized platform. Gain real-time insights, automate processes, and improve decision-making across teams.",
+      "productName": "ProDeskCRM",
+      "category": "SaaS · Enterprise",
+      "year": "2024",
+      "features": [
+        "Lead & Opportunity Management",
+        "Sales Pipeline & Deal Management",
+        "Marketing Automation",
+        "Customer Support",
+        "Analytics & Reporting"
+      ],
+      "detailedFeatures": [
+        {
+          "title": "Lead & Opportunity Management",
+          "points": [
+            "Capture and track leads from multiple sources automatically.",
+            "Assign leads to sales representatives based on predefined rules.",
+            "Track lead progress through a customizable sales pipeline.",
+            "Automate follow-up reminders to ensure no lead is missed."
+          ],
+          "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800&h=600"
+        },
+        {
+          "title": "Sales Pipeline & Deal Management",
+          "points": [
+            "Visual drag-and-drop interface for easy deal tracking.",
+            "Real-time revenue forecasting based on deal stages.",
+            "Detailed activity history for every account and opportunity.",
+            "Automated dealer progression workflows."
+          ],
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800&h=600"
+        }
+      ],
+      "images": {
+        "primary": "assets/images/products/crm-hero.jpg",
+        "secondary": "assets/images/products/crm-feature.jpg"
+      },
+      "path": "product-details.php?id=crm"
+    },
+    {
+      "id": "hospital",
+      "shortLabel": "Hospital",
+      "summaryTitle": "Unified clinical and administrative management",
+      "fullTitle": "Hospital Management",
+      "description": "A unified platform to manage clinical and administrative hospital operations in real time. Handle patients, appointments, billing, pharmacy, labs, and inventory seamlessly across departments. Dashboards and reports improve care quality, accuracy, and operational efficiency.",
+      "productName": "ProDeskHospital",
+      "category": "Healthcare · Enterprise",
+      "year": "2024",
+      "features": [
+        "Patient Management",
+        "Appointment Scheduling",
+        "Pharmacy & Lab Integration",
+        "Billing & Insurance"
+      ],
+      "detailedFeatures": [
+        {
+          "title": "Patient & Clinical Records",
+          "points": [
+              "Electronic Medical Records (EMR) accessible to authorized staff.",
+              "Track patient history, prescriptions, and lab results seamlessly.",
+              "Integrated billing system linked directly to clinical services."
+          ],
+          "image": "https://images.unsplash.com/photo-1576091160550-217359f42f8c?auto=format&fit=crop&q=80&w=800&h=600"
+        }
+      ],
+      "images": {
+        "primary": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200&h=600"
+      },
+      "path": "product-details.php?id=hospital"
+    },
+    {
+      "id": "erp",
+      "shortLabel": "ERP",
+      "summaryTitle": "Integrated solutions for streamlined business management",
+      "fullTitle": "ERP - Integrated Business Management",
+      "description": "A unified platform that connects finance, inventory, HR, sales, and operations in one system. Automate billing, payroll, procurement, and core business processes with centralized data. Real-time dashboards improve efficiency, accuracy, and scalability across the organization.",
+      "productName": "ProDeskERP",
+      "category": "Enterprise · SaaS",
+      "year": "2024",
+      "features": [
+        "Financial Management",
+        "Inventory Management",
+        "CRM",
+        "Payroll",
+        "Business Intelligence"
+      ],
+      "detailedFeatures": [
+        {
+          "title": "Comprehensive Financial Management",
+          "points": [
+            "Automated general ledger, accounts payable, and accounts receivable.",
+            "Real-time budget tracking and financial reporting.",
+            "Multi-currency support and tax compliance automation."
+          ],
+          "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800&h=600"
+        },
+        {
+          "title": "Supply Chain & Inventory Control",
+          "points": [
+              "Real-time inventory levels across multiple warehouses.",
+              "Automated reordering system based on stock thresholds.",
+              "Supplier management and procurement workflow tracking."
+          ],
+          "image": "https://images.unsplash.com/photo-1586528116311-ad861999e211?auto=format&fit=crop&q=80&w=800&h=600"
+        }
+      ],
+      "images": {
+        "primary": "assets/images/products/erp-hero.jpg",
+        "secondary": "assets/images/products/erp-feature.jpg"
+      },
+      "path": "product-details.php?id=erp"
+    }
+  ]
+}

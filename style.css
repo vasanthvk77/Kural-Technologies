@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
 
+html {
+  scroll-behavior: smooth;
+}
+
 /*===========================
   COMMON css 
 ===========================*/
@@ -259,6 +263,10 @@
 
 .align-items-center {
   align-items: center !important;
+}
+
+.flex-row-reverse {
+  flex-direction: row-reverse !important;
 }
 
 .justify-content-center {
@@ -775,13 +783,14 @@ p {
 
 /*===== NAVBAR NINE =====*/
 .navbar-area.navbar-nine {
-  background: var(--primary);
-  padding: 10px 0;
+  background: var(--white);
+  padding: 0px 0;
   position: absolute;
   left: 0;
   top: 0;
   width: 100%;
   z-index: 9;
+  border-bottom: 1px solid var(--gray-4);
 }
 
 .sticky {
@@ -812,7 +821,7 @@ p {
 .navbar-area.navbar-nine .navbar .navbar-toggler .toggler-icon {
   width: 30px;
   height: 2px;
-  background-color: var(--white);
+  background-color: var(--black);
   margin: 5px 0;
   display: block;
   position: relative;
@@ -880,7 +889,7 @@ only screen and (min-width: 1400px) {
   display: flex;
   align-items: center;
   padding: 11px 16px;
-  color: var(--white);
+  color: var(--black);
   text-transform: capitalize;
   position: relative;
   border-radius: 5px;
@@ -1142,7 +1151,7 @@ only screen and (min-width: 1400px) {
     font-size: 16px;
     background: none;
     border: 0;
-    color: var(--white);
+    color: var(--black);
   }
 }
 
@@ -1170,12 +1179,12 @@ only screen and (min-width: 1400px) {
   font-size: 22px;
   position: relative;
   overflow: hidden;
-  color: var(--white);
+  color: var(--black);
   height: 40px;
   width: 40px;
   line-height: 40px;
   text-align: center;
-  border: 1px solid rgba(238, 238, 238, 0.425);
+  border: 1px solid var(--gray-4);
   border-radius: 50%;
   -webkit-transition: all 0.3s ease-out 0s;
   -moz-transition: all 0.3s ease-out 0s;
@@ -2607,7 +2616,7 @@ only screen and (min-width: 1400px) {
   flex-wrap: wrap !important;
 }
 
-#products .row > div[class*=" col-\] {
+#products .row > div[class*="col-"] {
  display: flex !important;
  flex-direction: column !important;
  align-items: stretch !important;

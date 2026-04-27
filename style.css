@@ -63,6 +63,7 @@ html {
     0px 16px 24px rgba(96, 97, 112, 0.16);
   --shadow-6: 0px 2px 8px rgba(40, 41, 61, 0.08),
     0px 20px 32px rgba(96, 97, 112, 0.24);
+  --orange: #f27405; /* Brand Orange */
 }
 
 *,
@@ -433,12 +434,17 @@ img {
 
 a {
   display: inline-block;
+  text-decoration: none !important;
 }
 
-a,
-button,
 a:hover,
-a:focus,
+a:focus {
+  text-decoration: none;
+  outline: none;
+  color: var(--orange) !important;
+}
+
+button:focus,
 input:focus,
 textarea:focus,
 button:focus {
@@ -633,8 +639,9 @@ p {
 .active.primary-btn,
 .primary-btn:hover,
 .primary-btn:focus {
-  background: var(--primary-dark);
-  color: var(--white);
+  background: var(--white);
+  color: var(--orange) !important;
+  border-color: var(--white);
   box-shadow: var(--shadow-4);
 }
 
@@ -652,8 +659,9 @@ p {
 .active.primary-btn-outline,
 .primary-btn-outline:hover,
 .primary-btn-outline:focus {
-  background: var(--primary-dark);
-  color: var(--white);
+  background: var(--white);
+  color: var(--orange) !important;
+  border-color: var(--white);
 }
 
 .deactive.primary-btn-outline {
@@ -696,7 +704,8 @@ p {
   box-shadow: 0 1rem 3rem rgba(35, 38, 45, 0.15) !important;
   -webkit-transform: translate3d(0, -5px, 0);
   transform: translate3d(0, -5px, 0);
-  background-color: var(--dark-1);
+  background-color: var(--white) !important;
+  color: var(--orange) !important;
 }
 
 /*===========================
@@ -905,6 +914,7 @@ only screen and (min-width: 1400px) {
 
 .navbar-area.navbar-nine .navbar .navbar-nav .nav-item a:hover {
   opacity: 1;
+  color: var(--orange) !important;
 }
 
 @media only screen and (min-width: 768px) and (max-width: 991px),
@@ -919,6 +929,8 @@ only screen and (min-width: 1400px) {
 
 .navbar-area.navbar-nine .navbar .navbar-nav .nav-item a.active {
   opacity: 1;
+  color: var(--orange) !important;
+  font-weight: 700;
 }
 
 .navbar-area.navbar-nine .navbar .navbar-nav .nav-item a i {
@@ -2556,8 +2568,31 @@ only screen and (min-width: 1400px) {
 }
 
 .footer-eleven .newsletter-form .sub-btn:hover {
-  color: var(--white);
-  background-color: var(--primary-dark);
+  background-color: var(--white);
+  color: var(--orange);
+}
+
+/* Sidebar Social Hover Pattern */
+.sidebar-social ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f4f7fa;
+    color: var(--dark-3);
+    transition: all 0.3s ease;
+}
+
+.sidebar-social ul li a:hover {
+    background-color: var(--white) !important;
+    color: var(--orange) !important;
+    box-shadow: var(--shadow-4);
+}
+
+.sidebar-close .close:hover {
+    color: var(--orange);
 }
 /*===========================
   CONTACT FORM ADDITIONAL STYLES
